@@ -23,11 +23,11 @@ I build software that is reliable, maintainable and measurably less carbon-inten
 - Certified in Green Software Design (Eco-conception des services numériques).
 - [awesome-green-it](https://github.com/alvessteve/awesome-green-it): curated list of green IT resources.
 - [lighthouse-viewer-image](https://github.com/alvessteve/lighthouse-viewer-image): web performance auditing.
-- Writing on Dev.to: [lien article 1] · [lien article 2]
+- Writing: [What is seniority in software engineering?](https://dev.to/alvessteve/-what-is-seniority-in-software-engineering-an-attempt-to-qualify-it-442c) · [Dependency injection with AWS Lambdas in Java](https://medium.com/swlh/dependency-injection-with-aws-lambdas-in-java-f711b6a814c2)
 
 ## Stack
 
-[Java, Scala, Python…] · AWS · PostgreSQL · Elasticsearch · Terraform
+Java · Spring · AWS · PostgreSQL · Elasticsearch · Terraform
 
 ## Contact
 
