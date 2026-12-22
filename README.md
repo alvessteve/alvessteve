@@ -13,7 +13,7 @@ I build software that is reliable, maintainable and measurably less carbon-inten
 
 ## Selected experience
 
-- **Palo IT**: helped design and launch the digital eco-design offer, an early sustainable software offer on a market that was still emerging. [livrable concret : audit, formation, référentiel]
+- **Palo IT**: helped design and launch the digital eco-design offer, an early sustainable software offer on a market that was still emerging.
 - **Auriga (VP Engineering)**: took over a team of 17 after a rapid scale-up and led the effort to professionalise delivery. Over 12 months: 30% fewer production anomalies, 60% fewer security vulnerabilities, releases from monthly to weekly.
 - **Rakuten**: search migrated to ElasticSearch, 30% faster responses, on a platform with 8M monthly users.
 - **Givfolio (CTO, co-founder)**: built the full mobile platform on serverless AWS.
